@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c0b69e7e54604eca83b95450b97146ea",
+ "decision_id": "fd_e0adf59f7e2c4ed2b451f96f",
+ "seal_number": 1564,
+ "seal_label": "OMEGA-000001564",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/level-e-omega-recursive-research-2026-12-01/bc20935c547503e799b9d4067add9882ddb9fc3d6ecbc4895e3fa5b6e3835daf",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f5a68cb6dd94ed05dec599325f546752d70cda8f6a7ea6b857f96e5a3f6447c3",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T16:04:53Z",
+ "expires_at": "2026-12-01T16:05:23Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "uTH6ZuDka7pYXbl/84DeXcszHLIsNNk5T1I9VqX+ylnrj2oy6WvGbGLLTrKirpUKHKzHRc4i7d4+Cl6ERiIqBQ=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "bf384968b7b04280ac997ba8eba4885c",
+ "decision_id": "fd_f886b00c4efb4bf5b1b805e0",
+ "seal_number": 432,
+ "seal_label": "OMEGA-000000432",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e381m-shared-memory-missions-2026-11-26/7719d8171ed7777c11d597552088e4b8395bf92cbe293705ab23e3cf6f6dc118",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f8cd6b04603669468b8f0e84528ab8cfc533d1183f9d42d4d843d2b6af0e5200",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T18:10:23Z",
+ "expires_at": "2026-11-26T18:10:53Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "yxxtbSjLSfFZboQfF9EQjWbZAlH8648KsQy9Xnscq/fGj031z4nj7lKMopQHP4kbi0/C/DrMbtQk0l+E5WFIDA=="
+}

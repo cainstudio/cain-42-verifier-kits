@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "b6cfebb3d2694ed1ae70410bce39b469",
+ "decision_id": "fd_6c687dfe171649c48b519e51",
+ "seal_number": 406,
+ "seal_label": "OMEGA-000000406",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e372n-noisy-union-lease-2026-11-26/c9340b0f8eaa9e812d9051ebc5e8e0953387b59d9dbc76ac62421dd6396b5603",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "ae632b9c65197e6c1219dbdbfe471b38b88afb7c83732afebca1d2a00a08f005",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T15:59:09Z",
+ "expires_at": "2026-11-26T15:59:39Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "NeaSpAXuO31+3vqhLWXi+nxYvuNZLsuaKXH0TlTQe/d+GGabc/6F9QqDwk5Gw1KCN5BOlznD16Au0+MfNER7Ag=="
+}

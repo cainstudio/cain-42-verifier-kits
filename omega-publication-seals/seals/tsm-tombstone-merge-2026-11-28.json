@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c017a4e6707b426db033575472ad3356",
+ "decision_id": "fd_9514737f61b245508a345fe5",
+ "seal_number": 764,
+ "seal_label": "OMEGA-000000764",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/tsm-tombstone-merge-2026-11-28/160949d66f1321e644a6e5dc36752421a8556560f4b6d597bfda71fe9e85c52e",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "033dfd25cc89568a58444b728023ae3578066e6d3496232f8d67226339c005be",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T13:28:54Z",
+ "expires_at": "2026-11-28T13:29:24Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "SXP0UD+n6drRvcZllUKcY8ST7Q9lxSY5h++1Zcs4WU1tMyHAuKK0A356opgz5+Iera/9yvZhqS3r+7mDO/rXAA=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "cfffe6b8e6f9411eaa5acdc51e748d9f",
+ "decision_id": "fd_f2a07e37674e4f95af64292e",
+ "seal_number": 350,
+ "seal_label": "OMEGA-000000350",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e351-live-assurance-2026-11-26/2a6029155b26c44dc3a145bf6dc843021ee6092a5c72c0e273ad4aa9e9dcae58",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "fa4e929ae4416fb05721f00afc53808f6888dda8803e898845e70f4495f1e737",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T11:27:53Z",
+ "expires_at": "2026-11-26T11:28:23Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "0Z6p7EXz0VG1xHzfP52ulJ2qwdG0RNK0odiav8ls2lI2ZntSTZpSeAs3EJQvsXiDiHpDb7tm9J86PKBAjlJOCA=="
+}

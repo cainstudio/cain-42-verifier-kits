@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "833d4a3c845744869ff68e4d25e04a93",
+ "decision_id": "fd_d8a1ec1ed4074e3694e9c1ed",
+ "seal_number": 730,
+ "seal_label": "OMEGA-000000730",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/amr-anchored-mission-receipt-2026-11-28/9b34e87130958c58f3b749ddd21390b3e9f0430529e39dc29d11f5e8e7e8c55b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "fa4b21f4d913ceded1abed0dc9acb2a9504882c2845ee6936f2f7081097513de",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T13:08:20Z",
+ "expires_at": "2026-11-28T13:08:50Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "skPYN6/s3I/H0z7AT1hnxD4EB3/ZpxBrQNBPuN4JPXQtCTMVSUDIXPexYGMu5XVm+aicPfqCrp7Bcge0iY3fCw=="
+}

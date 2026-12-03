@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1ebb186d8db9449c9c2e19a741ca7611",
+ "decision_id": "fd_9624039ffaf545799a05810d",
+ "seal_number": 89,
+ "seal_label": "OMEGA-000000089",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e160-wallbreaker-superorganism-2026-11-23/e532a7d396a607f99b6c9d81843c1f5505049970c5775cf155fcbf56c1069d56",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "d8f4e2c55933783925d8c6acfd7b393238ea35fcef6c42c6171d409d5189d72d",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-23T21:15:44Z",
+ "expires_at": "2026-11-23T21:16:14Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "jZY17b5aZfqT5xcNMHWgS2GvfX8qBtq2JAWZMm/i8+4SGkzAXELHNzdaDvCbhkYqaKRFVLfX2upm6CrRcTGJDA=="
+}

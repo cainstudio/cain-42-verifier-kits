@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "d5a81290fa9d4df7bbf429a7f91c5c1b",
+ "decision_id": "fd_fb2bca57adae45778219d239",
+ "seal_number": 388,
+ "seal_label": "OMEGA-000000388",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e363a-self-healing-colony-2026-11-26/2d232abbf0a7896dc24a3b2a9977273b2518af954d908ed5b1ae99841b8a7d28",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "c3b5e1b633c6aea1e8cd32b8b919bcdf039db76e1234596c1d21a6e8c4e50bbb",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T14:07:09Z",
+ "expires_at": "2026-11-26T14:07:39Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Ryj2CETgfSJE0/1pvE8fyOSCP6FePzrvo0x2Fd+LSocO9L6TUseZGFjlVn8e25ZjPRWqKs6vCmkGV1eS9zzgBw=="
+}

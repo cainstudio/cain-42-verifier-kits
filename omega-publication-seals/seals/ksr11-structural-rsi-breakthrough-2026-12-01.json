@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "5f578e5b0e39429ab2fa7fedfced7512",
+ "decision_id": "fd_73286081b4ee48bca3a0c0eb",
+ "seal_number": 1613,
+ "seal_label": "OMEGA-000001613",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr11-structural-rsi-breakthrough-2026-12-01/15aa470af8daaca86c4fb320ef5fdec6fd5eaa7db41e7cc1ad47dd974fa11954",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "2830cd19f57c133bd4b301c50290d90beeeb56bd62e67902b236ac1df571a719",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T22:21:58Z",
+ "expires_at": "2026-12-01T22:22:28Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "QEcOflv0W7uXj9KmtpKKHVRJoZ1mf69v9UBDROZhTOL6SDl0EzYbIIjfiijNBpybDVwxaNaAq84sVmzXC7GKAw=="
+}

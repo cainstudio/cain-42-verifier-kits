@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "04d3ec21dfea41009b2acd2e4bfbcd8e",
+ "decision_id": "fd_78f59fa779d3499b89687f58",
+ "seal_number": 627,
+ "seal_label": "OMEGA-000000627",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e441m-budgeted-governance-2026-11-27/648eb4149fbb816cd374f4f1a35d850d66cc12d9c4e848a7ccb9a03ba3957e0b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "18632bb45ece0d0463b1d537cae9bdeb09fa79808ccd277c38427774af5c3138",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T19:17:26Z",
+ "expires_at": "2026-11-27T19:17:56Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "EkrShI5Tk+B3HCJxQRJDVbFVVrIyWKg3FqnHrjYR/lsI2TRfo656TrLEaGxE2prCL1xDM+w0fMWy2N1GqhOuAQ=="
+}

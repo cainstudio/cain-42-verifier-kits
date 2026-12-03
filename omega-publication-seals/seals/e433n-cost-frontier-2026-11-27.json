@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "d08137d0c51e4201995abb8e0b556d53",
+ "decision_id": "fd_ac525224b69b4ddbbd44b814",
+ "seal_number": 610,
+ "seal_label": "OMEGA-000000610",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e433n-cost-frontier-2026-11-27/fb09052ed40debfbcda4500b07d6f81db2a90db8e6a4cba87b316faa0a40a2b8",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f315012becc080c6a2f3d3cd98cb57661e376e64961f0081bb89051ff36f9e04",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T18:30:56Z",
+ "expires_at": "2026-11-27T18:31:26Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Zyole765Af7hJZLELFRNqSob70emyA0kVyQpLPm7InfgSZADgr1rvQioaaMXZqeEoKF9KM0D11Lb+/+InALsAg=="
+}

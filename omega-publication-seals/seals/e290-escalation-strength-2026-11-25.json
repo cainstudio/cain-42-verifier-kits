@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "cd5687716d9446cdaad1e5b2e6491f93",
+ "decision_id": "fd_849a1ab86058458c82002cc4",
+ "seal_number": 245,
+ "seal_label": "OMEGA-000000245",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e290-escalation-strength-2026-11-25/64a2c3c527ca38c90994a6e5b3f2a2668baae673540a1303d5fc788a4730896f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "af720c4e82c89d5c4eebbecca7962bf7bbe99c5d1ed22b7aa519eb7f5a1e33b0",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T15:17:14Z",
+ "expires_at": "2026-11-25T15:17:44Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "xfg0Ja2bvMrEWFGZP2h1WuB0lpDrG4OXrJ8qfwVBMu0KEzjJW+Nxk3YbNj2FcK8u6rnRFJFS9lF5YtahB7IRAw=="
+}

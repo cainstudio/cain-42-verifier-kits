@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "501caff25e5b45108223764d068055dd",
+ "decision_id": "fd_462541eec63c425eacfe66f2",
+ "seal_number": 1512,
+ "seal_label": "OMEGA-000001512",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e513-blind-grammar-transfer-2026-12-01/5a849dd432087cd82503ed66bd54100dbb55d882cccbdd909f3926fb6355e5a3",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "768710249cae397e866845361cc11cbac45ff96fde518a348551a821486f9f80",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T03:39:57Z",
+ "expires_at": "2026-12-01T03:40:27Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "9lo5zKVGX79hcRf0NmNzqwuKap6JxeHGd4yE8jFmDoRjAB7GZckuGwD6LP24jtwWNrJNsuiGDCHyvgxYkQMWCw=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "5689bd284a8b496fa3497d00d9527936",
+ "decision_id": "fd_c943c0558ba241a590482f6f",
+ "seal_number": 1183,
+ "seal_label": "OMEGA-000001183",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/sia12m-pilot-audit-2026-11-30/4fb06aef5e902499fb8888e1f672de68c26bcb8a24999bc7bd55719c0e251b17",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "377a0b78c35a54d48be0bdc72cf047f25823d60b822561edcaa187964bb80ac5",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T18:40:13Z",
+ "expires_at": "2026-11-30T18:40:43Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "tcA4O5TEbUSoMvvMterQtzz4ad5+VZSJ7y2GcOz11Th837i5/guoHDUP4WbsTAuxHJ3C83xy1BGa76UJO3fLDg=="
+}

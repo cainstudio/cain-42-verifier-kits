@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c4172fe206f640e3a920103c460e3b02",
+ "decision_id": "fd_4258c726f3d84ac2bf6ef763",
+ "seal_number": 90,
+ "seal_label": "OMEGA-000000090",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e154-claude-research-phase1-2026-11-23/7b99d6a0252d0c081409858cb670be468b00d5c9fd1f9aedb34aca375eaff392",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f6b95cf944e2d0cf165bfc1c9c677e03f4619ac629d1bca64a8152e4a7b43696",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-23T21:15:44Z",
+ "expires_at": "2026-11-23T21:16:14Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "6qW4r8KwqLjrzi5iarHLRdxFehujtUbafGFY1q+aBe5tMUwRC/jMN8BlMsjbZuV7r+oeINrEiTxOMKB7EWwnBA=="
+}

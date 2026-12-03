@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "6ab8aad26b97484ba985e8a9b2dde568",
+ "decision_id": "fd_562d81134e5046ba83187fb9",
+ "seal_number": 92,
+ "seal_label": "OMEGA-000000092",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e159-meta-rsi-superorganism-2026-11-23/31c7fbc324d6377ad593444d778bd57c5305e4967050303b8341ab3d8c910a5a",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "af02fa26ee80b43d4fdf6f898b022404452d02bb6664688c3000fb5b81baa215",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-23T21:15:44Z",
+ "expires_at": "2026-11-23T21:16:14Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "6MfNWomwhTC1LRSKsOWcTD9VzCXP7hkmI1IRYVGfXBGw5LDkcpUPMwUSXJRKBk8CPPhEMKp2jxQFh0k7rb9PCw=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1063f657e31b4e2593a2dc4b23d3cf97",
+ "decision_id": "fd_bf2a10b4f7d34381a611a2ff",
+ "seal_number": 398,
+ "seal_label": "OMEGA-000000398",
+ "tenant": "cain42-publications",
+ "verdict": "DENIED",
+ "blocked": true,
+ "authorizes": false,
+ "authorizes_reason": "verdict 'DENIED'",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "deny",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e369-flat-budget-2026-11-26/e0e367b9c5995c2884b592c50854fa47b58dac192a9fd28d5a57e5bc0ada19bd",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "b188a1a8660550e3df8d65fa7775ff4ffcb2985adb4b014db13a4ef504daa3bc",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T15:17:02Z",
+ "expires_at": "2026-11-26T15:17:32Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "AZ/dgzj0cxZyYVOfjkYLhmEzjTl4pDDym1NZbRdZ2U8nLHqGp6HptoJBUBtqWcpVQ9ctKHUgGIllo6ESEhbiBw=="
+}

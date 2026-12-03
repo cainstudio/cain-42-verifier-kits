@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "6d27d83c0d7448a6ab825f4e364377bc",
+ "decision_id": "fd_72f4bab52cb9401ba7ced232",
+ "seal_number": 1001,
+ "seal_label": "OMEGA-000001001",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/sia-1-adaptive-allocation-2026-11-30/4d12205f4177eba19ac9b7d9828ed97dc812f5076db88c24c3298e5964155eba",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "b53998771426926d7c73a4814e4e0381beac596e692aa9557f730f3013e294c3",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T09:01:15Z",
+ "expires_at": "2026-11-30T09:01:45Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Ku3i4CLsIqWxygY3Z9O5A5T6FD9rEegX2Drw2aJ5aI1UncPBk+D7EUSn3Kmeh+wijh6Zi6ztgnJKxFLHy0a7Ag=="
+}

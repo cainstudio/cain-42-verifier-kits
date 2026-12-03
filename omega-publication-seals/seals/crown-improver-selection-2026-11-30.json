@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "8a92da0e386e411b887d5276a8d4b553",
+ "decision_id": "fd_d6b72aa91890441c9c55d1c2",
+ "seal_number": 996,
+ "seal_label": "OMEGA-000000996",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/crown-improver-selection-2026-11-30/f4a075085435395dc28148ec478d9a55e5de376e2282d77be3c26b3aab45ac58",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "396277c0719414dc0152b6561895a8e79006c36c99afca436b674ef9c0c8c2ca",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T08:06:11Z",
+ "expires_at": "2026-11-30T08:06:41Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "XgfcUuwbeSqDlmP/SWN+DiDoTuwuW3DahgGeFLGEeOkARGIqdZSTvEewP6f9vMIPw48ZQJUvaSAzVdzz8laUBw=="
+}

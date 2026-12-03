@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "d176411355084bc18f88ce0c58f9a60f",
+ "decision_id": "fd_413f755940324c0e8721cc02",
+ "seal_number": 286,
+ "seal_label": "OMEGA-000000286",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e324-fractional-hitting-2026-11-25/7e4c5807be508a2560bd85631547dc89ac6a4ae698fff2c7db9ef41bb6803a18",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "49ec41598dc3d1bf119c753eb3a186d4063c5c4e20a22cff76103ede493347c5",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T21:03:23Z",
+ "expires_at": "2026-11-25T21:03:53Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "0jAyGvnL3Xper6/4kzF9+l/Gpioj6OKfBy1ExAIu/P0OitSBEKflTSymuN/wyrAYhaUgU8W6FJcoMVA+sZ84Bg=="
+}

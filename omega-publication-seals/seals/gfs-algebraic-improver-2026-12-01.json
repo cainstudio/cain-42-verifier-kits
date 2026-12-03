@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "e2f5fe0006614bce9c1de0fbeec72ee6",
+ "decision_id": "fd_395ccd092a3d44858dc98b70",
+ "seal_number": 1350,
+ "seal_label": "OMEGA-000001350",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/gfs-algebraic-improver-2026-12-01/85858907655c92367a42c13d8dc0ad31619ee067390055aa8305a242102c7f60",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "acefd227e103a3193d24bf9e22d1d196ca858b3f767f9d5c1cfd7735fd75e96c",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T01:34:04Z",
+ "expires_at": "2026-12-01T01:34:34Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "fKQvx9dQV11KtO4uSzUw0MeSMQo2yGTGk+32Mb/uqpm3xUjp6thC2MGLu+PyvKLeyihSF/CpPZ5wy4L7xEQXAw=="
+}

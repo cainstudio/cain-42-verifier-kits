@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c3966b9b2290429084d6ac7466b7987b",
+ "decision_id": "fd_09d55781279c416fa16b219d",
+ "seal_number": 233,
+ "seal_label": "OMEGA-000000233",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e274-model-repair-scale-2026-11-25/b813f6e47a7de46af082507b9d76ab28bc4502bfd37c8adbe501ef7d7f0729c5",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "e13f7a346ec1c3db9b86cf928bbda7f3e71167e88ca21e1fad9123b58aa7c4a3",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T14:15:32Z",
+ "expires_at": "2026-11-25T14:16:02Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "zmwVWK42ujshgqk3RJGZv3wG5pB4oJUvEUTx/d7Pk+2xoC7KEoziRT0b+K2rYg9RmUKifsMI0rPd9ysIH71UDg=="
+}

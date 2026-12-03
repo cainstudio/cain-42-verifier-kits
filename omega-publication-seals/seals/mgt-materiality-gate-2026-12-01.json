@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "bc7dcdc6e8d5495d95e2994c7c038200",
+ "decision_id": "fd_00036cc550af414e87e072a6",
+ "seal_number": 1333,
+ "seal_label": "OMEGA-000001333",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/mgt-materiality-gate-2026-12-01/1857583a4e063630efeb50f79c1f0372c0123c0941bc7fdb1d250dcd0219f7b6",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "39326a03f5486a536acdbb69ece8e0f5647848fbc054361cb4db8c4364394fb2",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T00:49:09Z",
+ "expires_at": "2026-12-01T00:49:39Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "haHF64J+u5lA9Lf/IIRp7SdCmXW+bxJmCiz7yQdbGrlBdbPFE6tqjOCkhvJhUDMofhy0k1F48dDnOoaSC46DDA=="
+}

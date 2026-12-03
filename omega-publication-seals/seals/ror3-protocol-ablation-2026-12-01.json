@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "b04edcc3b9164158982e2c0ef0560ba2",
+ "decision_id": "fd_0e9bb760a80e4afda0d393c4",
+ "seal_number": 1558,
+ "seal_label": "OMEGA-000001558",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ror3-protocol-ablation-2026-12-01/240cd41e3f36016877d6809e0417ee1a8ed0bc5bcf62b83bdb437e2ef8ae4eaf",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "797c0ad575eef4ed6428b04dfb39e68013f667d827ce34947ccf77e7906ffa82",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T15:59:36Z",
+ "expires_at": "2026-12-01T16:00:06Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "HzMOZKulHMtsczp3bBUx1q+RhrimWu5FRAtZkHZ+0URiWg3n5139RTaZRW/JOc0HRY0MY0ehwSnRIg1rX6oiCA=="
+}

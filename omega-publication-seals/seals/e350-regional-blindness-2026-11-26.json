@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "62da26e58c6f488da9fc4bf600cc3e68",
+ "decision_id": "fd_3d4b1159c3554f528905e129",
+ "seal_number": 354,
+ "seal_label": "OMEGA-000000354",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e350-regional-blindness-2026-11-26/c2c31d811e151ffb468048fe0316ac1a65446b5346328c26f7bcbc50388e6070",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "27d720bc05b5223bc5f40ffa4c0477dd6dd27f92032be08d5d4f39305586bee9",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T11:48:09Z",
+ "expires_at": "2026-11-26T11:48:39Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "ay1FZv0SK2GTeu69v9/10dfcB1t2HUq1ay1jVYBmy1RqaNvuDgdlyo9TjbtYt/jTERcicBI/usewlwHYeOQ0BA=="
+}

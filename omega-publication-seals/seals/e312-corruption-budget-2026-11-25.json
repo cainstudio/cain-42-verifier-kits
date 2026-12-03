@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "3f410e462f684b1f8a964230e7cc0dcc",
+ "decision_id": "fd_dbabaafb0c424901b654cc69",
+ "seal_number": 275,
+ "seal_label": "OMEGA-000000275",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e312-corruption-budget-2026-11-25/0406a4a1318798bd416f495bdc01f9ed73a868de0b1905739dc117b7a2ca1da6",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "ebd879d50c03b9b66d28d23b31a3ff704b1ee383d3b994c2b444499491747a9a",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T19:48:34Z",
+ "expires_at": "2026-11-25T19:49:04Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "MeyclwxCMPpNntlJ29bxiM+8dW0Cb7eReQvdz/8ntRItfDMv+rqLMwHnuQioLL4kLDPozMhgP7rqnjtHx/7pAg=="
+}

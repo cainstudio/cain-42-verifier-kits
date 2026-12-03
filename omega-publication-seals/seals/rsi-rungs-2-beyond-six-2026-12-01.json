@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1c679ec053394b9b9527187542cf9e3b",
+ "decision_id": "fd_f159bea60ceb48908fbd9c26",
+ "seal_number": 1554,
+ "seal_label": "OMEGA-000001554",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/rsi-rungs-2-beyond-six-2026-12-01/de7970cee3ac94c6c52274d2c616f6722c66c55576d2deaa801243e644fb3bb3",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f09084114be354ee8d34a3c52d777a7feb572da8bbf3763da344bba3db00aef2",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T15:56:12Z",
+ "expires_at": "2026-12-01T15:56:42Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "bCMqXcTFeaetbwcmOhYFlGxWpOiusdpvocs1hUqYOWw0OIuvKMWesmsXZENq9NZJd4rjLdyDf9HKtw9SmOjTBA=="
+}

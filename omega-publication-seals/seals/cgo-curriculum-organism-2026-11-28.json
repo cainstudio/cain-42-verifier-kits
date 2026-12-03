@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "6169e5370bf24e8fb56db00a5b47a2bd",
+ "decision_id": "fd_309a36b258184bef8e6dd27c",
+ "seal_number": 782,
+ "seal_label": "OMEGA-000000782",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/cgo-curriculum-organism-2026-11-28/b8912f542cdb606a257a03a31a2a3d384b1962d44b7f03cf295952a016da514b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "b1ba0d9776423e226ec013829ee9da1a739866b178fea15c0ffd8a5ac34a237e",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T15:06:43Z",
+ "expires_at": "2026-11-28T15:07:13Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "X88Md+flrV1AFeKcSTcdMmSOrV+Rfy1wDaX7rdVhLyQe3meYJqPzVVrsKbEhFa/0dw14lIllBQzcBHpbl22VAA=="
+}

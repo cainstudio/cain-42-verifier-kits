@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "65c51ea0869c4a90a3df99485fbea5e4",
+ "decision_id": "fd_1c56ef7793c548048243cfdd",
+ "seal_number": 264,
+ "seal_label": "OMEGA-000000264",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e301-adaptive-decoy-pinning-2026-11-25/d09ef2de24c90bf95942c57cb714a21e3ba05465bce6764d3ee7368ac5ce65f5",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "9dfc856b4bd42fd5d3151d379d5b2c7e91ee0ceb66e5558357ec5742259813e5",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T18:03:30Z",
+ "expires_at": "2026-11-25T18:04:00Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "zfw3K/y+wRPqhzM6mD7pZ/e+ZQ9OzTaNfkE8RAvj8UaMK3LglBXrGEc9MIN/CQVfs4XTlT0IrrW1rGwr/QLeAg=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "3f38f318cbb34d4aa17cfbc96cb5aedc",
+ "decision_id": "fd_b5cbe541f03f4d46a9e06319",
+ "seal_number": 915,
+ "seal_label": "OMEGA-000000915",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e479-cdx-capability-dominance-2026-11-29/549d536d3076dbac453bad0a0e54ee2d9ac2356519cb679428ca9191d89fe067",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "6c7b6c6b0beccc6fb9828947184581a9874f848bfa127610fe8fd1c82c4cb08e",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T12:36:21Z",
+ "expires_at": "2026-11-29T12:36:51Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "h+CWrUhJU2ST4pkL0TkZ6l34AagQarBbkT58PYACob/bHwNIB1az8QBlGH5BM2w8y7ifIYb3FqmyWew3N6veDg=="
+}

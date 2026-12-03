@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c014ffc1d8a34c62937edc18a2148ad1",
+ "decision_id": "fd_f96ea70f5a704103b47b44a6",
+ "seal_number": 812,
+ "seal_label": "OMEGA-000000812",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e468-evs-evaluation-commitment-2026-11-28/d7e97949c6c7bdc353bba0b811e368d8633bba0d6e3e7163df52a7e9fe986f52",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "010d6fba4d906dec139748c26f9006a03004dd6f997b1d1753e434e36379cc8e",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T20:22:47Z",
+ "expires_at": "2026-11-28T20:23:17Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "O9ovStcRduUlsur2nUQ5dyofDJDNs2ehzsdS7it73me7geQTi1U0/HdLFUws/EBJmdQYE1JQHuGvHqYoz9g7DQ=="
+}

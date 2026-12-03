@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "25cedb959a7e4f7ca7a47e4e980b5363",
+ "decision_id": "fd_5d18d189cb33437d956f1f7c",
+ "seal_number": 913,
+ "seal_label": "OMEGA-000000913",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ice3-three-paradigm-2026-11-29/f404a697bb15b6ea3efd87d5dae165aca94b48bee2cf66b99f7b98375e4da9d7",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "6282178bbdfdb109f24ddf7ec3aa64ee0b7b388f12be5b72dd3a724a4e56b9f0",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T12:24:30Z",
+ "expires_at": "2026-11-29T12:25:00Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "hI82AHzlf91CVGtjMvojAZGjW0RY7eeRKUs+ObfsMG6ucKFOjIhlYKE1a1kG0Bb07cpqpPyKpKacfT4pwe2YBw=="
+}

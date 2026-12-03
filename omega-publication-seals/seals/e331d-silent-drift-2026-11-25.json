@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "2385325f85274ac3b4f28e199e4cbcba",
+ "decision_id": "fd_fdf9a4fa33dc47f7940eecfb",
+ "seal_number": 302,
+ "seal_label": "OMEGA-000000302",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e331d-silent-drift-2026-11-25/d792b4c9e603bcde28fce6921e28e06d2f1bb4179581fea7411e22a123602801",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "12bfb796ab8b5ab4e5d0a621bbe73808eda314fef8be958263905ace10fd7609",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T23:39:04Z",
+ "expires_at": "2026-11-25T23:39:34Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "bsAItSwzkF3V+S07uhm18H/MdSP9/HPKG8RRAkeOkdiVwrKnLsfIsxykUxIOHtNkOLlHIXDKkF9L0JaAZEyZAA=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c703716a6d5743f6bb36f52aeaae01d9",
+ "decision_id": "fd_b759fc7673024917be3de0b7",
+ "seal_number": 240,
+ "seal_label": "OMEGA-000000240",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e285-dedup-cross-audit-2026-11-25/0bf81a4a63ee42149fdfbe203ac31a5e45b4108471b59737069639993fc92610",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "31da2acc6314b000696af6e701d40de647cac0173b2880086bba12b780cf6fcf",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T14:55:18Z",
+ "expires_at": "2026-11-25T14:55:48Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "KH0epKtgEFDCrYwcaWHLd7b1KpDoCsw/DWCI7ENHXq+MmXxQKnDLjCO6bpGESDfNIPsLNgXMwwotp2n9K0ElCQ=="
+}

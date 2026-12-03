@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "0d03bf88469440dab9a3cc03bf6327e5",
+ "decision_id": "fd_4364c95c1ee242cba1e0f6aa",
+ "seal_number": 981,
+ "seal_label": "OMEGA-000000981",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/mod1c-heldout-family-hint-2026-11-29/98129deb2c3afe57b7f8fd4da97de75a3e00f85abd7e462a6f8aacec66c20587",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "26b876f7f47bf27b66b5f48d080f70fc483424707d060e122c8acc21fbed5299",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T23:59:52Z",
+ "expires_at": "2026-11-30T00:00:22Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "KpnZ3zA0Q35aJrphxM0TUEMW/t+G54neUnJM8b+ZO969URJyW1aSq77RkKBcICzEQnObrnuyINaPj2MXg/k2BQ=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "637015e5676246b6aa1b39541c2938ca",
+ "decision_id": "fd_07dddfdbd3aa4b199deacdbd",
+ "seal_number": 583,
+ "seal_label": "OMEGA-000000583",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e422m-experiment-coordination-2026-11-27/688a63910b203efeba82da142130e35e446eb4434ecbbeadf647a9dee4f626b2",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "c0be0717235dbec20ee7c58894c3060c4888790d6a41e340c35bad0400a6acf0",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T15:21:25Z",
+ "expires_at": "2026-11-27T15:21:55Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "K5X1Q6PUZ3CCExR2XHk3u3vVLF1CG8aeugugr02VAB+E2Y4jGAPdYxAhsbKNJ99ATIwMW2lQirjqUu3tc/CfDQ=="
+}

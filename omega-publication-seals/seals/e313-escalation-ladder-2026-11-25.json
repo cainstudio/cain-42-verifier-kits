@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "40bf7ff638464aaab70ae091f0b8f1f3",
+ "decision_id": "fd_dba4f24d91b444cdaf1fb242",
+ "seal_number": 278,
+ "seal_label": "OMEGA-000000278",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e313-escalation-ladder-2026-11-25/46cfffceb94298e5f36f8d7f524afa2b4b20287a2b57f0c793905c495341da9d",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "330c58b681e27c37c59d50c66be4dbab13fb6e99e694be1a1f319a178361717a",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T20:04:01Z",
+ "expires_at": "2026-11-25T20:04:31Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "BeOameHuOseAyg//OhKe0KfQoWsmbn5LvZWL73HPHLVwQiG1kku40bw/fcSekyHbPnL40XAuCm9c9Ykr41f9Cw=="
+}

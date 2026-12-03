@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "a9b526adcd1444839ebe53c178ffecc8",
+ "decision_id": "fd_808f0f7c382a464f829a26f7",
+ "seal_number": 619,
+ "seal_label": "OMEGA-000000619",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e437r-lineage-retraction-2026-11-27/158afbba3522acd8f97b76139fb57980a078b5e38fafc004d9310718d7a6ae6b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "2d1789c8b9d6a76cd5eb5da292df8720b014ea46a955d8e80783aca724525879",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T18:58:08Z",
+ "expires_at": "2026-11-27T18:58:38Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "RCuP3jGAYo2uUzHGsJcxwATjbFqneEdMg8y52oj8Cn2sR3pMAELDps7pxJebytMU+/0EnE56KS92PlsW+y7EAQ=="
+}

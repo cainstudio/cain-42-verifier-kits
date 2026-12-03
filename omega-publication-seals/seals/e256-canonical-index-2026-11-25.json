@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c9519c589b9a4b3b991e544714e07323",
+ "decision_id": "fd_a6c2929c543643c1b40ca8a6",
+ "seal_number": 207,
+ "seal_label": "OMEGA-000000207",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e256-canonical-index-2026-11-25/6e7544126238defe47def5b8e2970776308ca3d54c29f573db9e937cc536abbd",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "a32deb4357dc664f44a8f56876d2c514150d9f6519b435e88f89ec2312af01eb",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T11:53:57Z",
+ "expires_at": "2026-11-25T11:54:27Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "0VspamcXVVDAeAU6ibU78dQx8aATBBFOxnnKIqvYjT8D2B5hdnkgqiAB431C8Kg2quSJ8dMn14qpimKjKKGhCA=="
+}

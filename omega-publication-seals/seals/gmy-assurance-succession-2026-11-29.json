@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "f73999a1614847c3aa0f24491631d252",
+ "decision_id": "fd_2d7ced8bf2e14be99644c383",
+ "seal_number": 838,
+ "seal_label": "OMEGA-000000838",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/gmy-assurance-succession-2026-11-29/5300a26c35eca9c80c8d6e62b8991d21ff0923a108219b6fa5ee1f06fe087c2d",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f77fcf67f82a847754eddea551a0dd1fe14451d08e01c83413f39e6589b8a21c",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T22:21:54Z",
+ "expires_at": "2026-11-28T22:22:24Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "MELXosWKwCiLKLWk1a5j/2cRud6dMNFqYpH3Q7booNOZVyspLSRi16BZew2SdPvT4GYS95pr5dfFeyektJ0mDw=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "eb3472b4f1b5465fad603e44ea5f6d24",
+ "decision_id": "fd_eec70a9ea01842b08b480a72",
+ "seal_number": 307,
+ "seal_label": "OMEGA-000000307",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e331l-rule-leases-2026-11-25/333e2d130f19490363428fa31d564fb4356d62051ae8819a877218e86b47f00d",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "4c963fa171f811b1cfd20c12c4ccedef98c202fea97dbea9d626a88ba3f66be5",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T23:51:23Z",
+ "expires_at": "2026-11-25T23:51:53Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Kjl0cv6gYPDRzeuI5PezK5g/w2OGmd01SE3Yq1bFZirp2cQpiTwHgzsRX6+yaQv7uf6C0R299aYCTgXIRMLQDg=="
+}

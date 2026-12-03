@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "40c92e31d59b4ace8b03c2932edf4fe1",
+ "decision_id": "fd_f73494fca6d74ac68fad45fc",
+ "seal_number": 863,
+ "seal_label": "OMEGA-000000863",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/real-precision-repair-2026-11-29/118723394534bf08e6fb8d9e2d219a20663d076855cf5b536fecb3c3b2c69ce7",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "b8b9121c4ebd36ac399be8791429042dbf18ff01ac12bff1605cd100ac16a286",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T23:14:08Z",
+ "expires_at": "2026-11-28T23:14:38Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "qkJXnBj9DkCBb8huRn7XDnaiJ9keHwO0n/vxN3qqNo0XfVA1fpAsSAGEmLxZ+glm45iUovJFcqD7rgRxa43gBQ=="
+}

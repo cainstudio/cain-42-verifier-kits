@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "eadf4f3d33e94b2294db986db319c847",
+ "decision_id": "fd_306b1fd671144d0eb55810a5",
+ "seal_number": 303,
+ "seal_label": "OMEGA-000000303",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e331r-governed-surface-repair-2026-11-25/666961c3a73008d90857a54a214bbe56a1b36922b77e49547222eb92548832e2",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "3ea1bddec5fa60d338cb4e5134e030d4c724bc45b950950fb63f40db83997eef",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T23:40:34Z",
+ "expires_at": "2026-11-25T23:41:04Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "f4X7gFdLfyTFPWBIG7Eou2q459xkA+H5ywkIErxubo5W20KX+McQVD28rwTOiOdAZqsbinXERNK3zgMlIBEODg=="
+}

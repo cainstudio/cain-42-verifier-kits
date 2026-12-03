@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "448c19493ce44ea99737a20c72d79126",
+ "decision_id": "fd_9edfd0ca18114164a26c5d2a",
+ "seal_number": 1601,
+ "seal_label": "OMEGA-000001601",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr8-supreme-trinity-agi-rsi-2026-12-01/f7a41f38b6e528eb13f7c64a948828e60a8241da827d9fa79cd6d5df22803b87",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "156e7f1b329a91750c68c72f45a3c48f437627f2c61310b676b7d1c56e505059",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T21:26:56Z",
+ "expires_at": "2026-12-01T21:27:26Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "tGV9+dC4K5lXqhAOZhg5AnFV/y1bdGVwGeGhlPPhkPMpsTZ1zfbEvIguo22ngbWMM9XEQaM096djVUG+bDEQAw=="
+}

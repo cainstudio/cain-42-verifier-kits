@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c3f20c7194694bd089da8271060d810d",
+ "decision_id": "fd_545e7d9aa5374a6e91e8d7b3",
+ "seal_number": 309,
+ "seal_label": "OMEGA-000000309",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e333-transition-closure-2026-11-25/16730de9db75c2afda46bffb4b49a80df39071bd0f91ecbd6c5413ba9ca76c6c",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "0559ed4cbab37359cfa8cb00e336d1a35dc2bdb2b553fbf5a81ffec7d530f923",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T23:56:54Z",
+ "expires_at": "2026-11-25T23:57:24Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "aEwayZykguvi67XHhpJDPsJlk7JLmPMdHHa2a2PEY055jfTi5zoU365IV8zYktklhz2qYfIKY8TupmFXj5XHDg=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "15445b089b294edb8ea6135f254dae4b",
+ "decision_id": "fd_5d2c075177214b4f87c2988d",
+ "seal_number": 873,
+ "seal_label": "OMEGA-000000873",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/frj-research-judgment-2026-11-29/6d689a79efc5019ab250c6db6e3c5bd5e3d86f82634c88f5eaf01483a9957f6b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "6d007b7f7c52043718b20aec62feebe58a162eba3f1489c74fd6606b74a7523c",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T01:15:19Z",
+ "expires_at": "2026-11-29T01:15:49Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "4odkUNDObCwTu+FZJhe/VI0SlkvOi1VqTpNMGbw8wUmqyC0tN3VQa9hwOM2a6I7lMmtCRVnMEnEloqqsM594CA=="
+}

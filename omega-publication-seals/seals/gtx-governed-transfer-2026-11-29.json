@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c240b268f88c4f9e881d56766fc9321c",
+ "decision_id": "fd_9decfa4fe3104f96b0f7e4a2",
+ "seal_number": 872,
+ "seal_label": "OMEGA-000000872",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/gtx-governed-transfer-2026-11-29/14c55f139b23d146ac2a433f20e837b40261598e17fcc1a8309563bf96987d7f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "5ca2eb04d35ea8743f4f775e5a1f4cb5d4b063e486f9b126562b9d70f2d8e04b",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T01:08:43Z",
+ "expires_at": "2026-11-29T01:09:13Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "s7wL7BE4Iit0w90vAIeXtMUdt3eJ4vBr2qxXkQn++VMh0ocNIBNOyl9zki81xrLE5qOiOLDsssT960q2ahoxAQ=="
+}

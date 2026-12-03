@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "70ffc1a6bee147ca97d3a2382edacf23",
+ "decision_id": "fd_2d21abdb12604b48ac29f0d9",
+ "seal_number": 404,
+ "seal_label": "OMEGA-000000404",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e369-flat-budget-2026-11-26/34926c43f5813e287803379654d4147f9cc56a1530b389dac8a241cd007a34e9",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "2ee4937147b5e6bdac7b9a840d870b76fbd6b3113c389c2bb81d245648b88326",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T15:35:55Z",
+ "expires_at": "2026-11-26T15:36:25Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "q9jicTPjn4kdGkZSq4ycq12DBii9xjNJT05AEt4OMMLU1WGTm9IbJvWAcQxBhTqDo0TO7xEZAWDqZRmS51xSCw=="
+}

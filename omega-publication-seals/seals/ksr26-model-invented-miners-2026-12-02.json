@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "3339e69606ef41d2a3235bdaf4e270f1",
+ "decision_id": "fd_33830920c7ac45f1b998c74d",
+ "seal_number": 1656,
+ "seal_label": "OMEGA-000001656",
+ "tenant": "cain42-publications",
+ "verdict": "DENIED",
+ "blocked": true,
+ "authorizes": false,
+ "authorizes_reason": "verdict 'DENIED'",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "deny",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr26-model-invented-miners-2026-12-02/51e7d72ba5b81462b14e1bde91d8d4d344259d791fc665a1782dfe84a73e254a",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "315696907406c4087149542a5c98be599af7bb77272610b5fb509a9653283df9",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-02T21:54:16Z",
+ "expires_at": "2026-12-02T21:54:46Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "g2Uz3yAEnwqyz1DBALrElbRetEk+6nLAxjUlsTURV1z/ZFSguZR1uCPFC7WsQ3WDuQ9my1SAEKGHe2Eos+uqBA=="
+}

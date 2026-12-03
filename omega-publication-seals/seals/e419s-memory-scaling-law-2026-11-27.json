@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "e177bd89ad8f45d4ac4ae78ea3ceb35f",
+ "decision_id": "fd_f35c1134e46b4037a74f74f4",
+ "seal_number": 577,
+ "seal_label": "OMEGA-000000577",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e419s-memory-scaling-law-2026-11-27/a2ceee7fc85594a3827edc617f987ab4d6bd35778883ae6ebc0895ea7e46b556",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "9b48940cde33090f28c6987aef45ebbd7f879c80e98c30a89ae0f3e84dd0f4bf",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T15:05:49Z",
+ "expires_at": "2026-11-27T15:06:19Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "omJlBZ5mEUrCkPaiScwSitNIT1BkTApzO+ofk0rhJ9HfDVXLw1ig11yEyNkAh4Q7gNap7IhlDaYmzJLDYX/gBA=="
+}

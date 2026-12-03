@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "4e892bbe131e483db192717f4147c01f",
+ "decision_id": "fd_c88e1e4c2f2d4981abc98fe5",
+ "seal_number": 1005,
+ "seal_label": "OMEGA-000001005",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/review-packet-cladder-lev2-2026-11-30/ad878478076388ca65e6ac7e49f3e3c4a700a7a1dd09613e2e8d3d4e004bbd3c",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "55283397e194e2345998e2b358b5e550f08db2c1dc23e5567f7e5414ce4531eb",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T10:14:18Z",
+ "expires_at": "2026-11-30T10:14:48Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "4bdY/gcIVyWY8w+UJRcoE4XViqozjBMtkg/KG/1hySldv5ReEE9SzfnHNW/6Q80yWPKI0mmPl63s5347aWjCDg=="
+}

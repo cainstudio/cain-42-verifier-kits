@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.external-review.v1",
+ "reviewer": {"name": "", "affiliation": "", "public_key_ed25519": ""},
+ "reviewed_at": "",
+ "scope": ["rsd-rsi-decidability-2026-11-30", "sia-1-adaptive-allocation-2026-11-30",
+           "sia2-sparse-discovery-2026-11-30", "sia3-discovery-cost-2026-11-30"],
+ "commands_run": ["python3 reproduce.py --repo <path>"],
+ "result": "PASS | FAIL | PARTIAL",
+ "findings": "",
+ "limitations_acknowledged": true,
+ "signature": ""
+}

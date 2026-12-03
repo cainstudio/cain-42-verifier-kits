@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "52df82aa46984973bfc37f29cde9564d",
+ "decision_id": "fd_ab1f01bafb1d45d98c4e9ce5",
+ "seal_number": 390,
+ "seal_label": "OMEGA-000000390",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e365-superorganism-doctrine-2026-11-26/94b79119758d445eba07add997924e2b29e691fdfa2a536804ac66e5b047572c",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "4b94023082c3f6009b1d1e6888e99dde0b1e76f5e169d3871e1596950fc5dc43",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T14:17:48Z",
+ "expires_at": "2026-11-26T14:18:18Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "d8kBv6FiV5pu8nfszgK+kxx2AViMPfnHJkSppBbdcguADwJ98/lwbzKKAaXM2/rKDttADiTWnaU+u0pvybYFAw=="
+}

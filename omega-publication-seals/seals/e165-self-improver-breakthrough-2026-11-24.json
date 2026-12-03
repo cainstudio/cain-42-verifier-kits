@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "7ad01e647367428cb5a32eac8f3d9e30",
+ "decision_id": "fd_7f718acf88584a3986797f17",
+ "seal_number": 101,
+ "seal_label": "OMEGA-000000101",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e165-self-improver-breakthrough-2026-11-24/1095c177ef7762b576e78f33ea2e7f99651b3c94588f063a5e6f114b5357f434",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "544f0cc81b232ea9f81587a5485b24f82af0b87cd46107be7df7858b6c815740",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-24T02:11:50Z",
+ "expires_at": "2026-11-24T02:12:20Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "FFA7/xJpIralCh3T+8Pci3cCDD6vqAZHLJx/FT2mZTyPkVr3a7SZrMtEBzRVKvHw1JPlan9jagtYtaa1m3eWDQ=="
+}

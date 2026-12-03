@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "fe77874c2aa34f6baf6d878e101eb6b2",
+ "decision_id": "fd_3da8edbb24004ea9a3edd1ad",
+ "seal_number": 330,
+ "seal_label": "OMEGA-000000330",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e343g-governed-identification-2026-11-26/32025e7486ce3bea649f81f377481c35105a7ce4b2e7352846dd95dde04145f6",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "0b41d89802737b2808b4db22ee2720b678a7ce0f699d801ef4da2659bb2d9da2",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T03:11:29Z",
+ "expires_at": "2026-11-26T03:11:59Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "RtUuY8HczjUSZ3JGa1bAMIAmwTT/Pm4BQTuFArA0IpA6LyzgFzLQ2B0pSB7hC0MWl9kmCqSMBUR3r3+6xe2GCA=="
+}

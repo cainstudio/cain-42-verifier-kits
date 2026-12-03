@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "dd9439a810ff4dd5b63ea5cd5779c7e0",
+ "decision_id": "fd_d862554d0d3d4dafbc41b2d9",
+ "seal_number": 229,
+ "seal_label": "OMEGA-000000229",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e270-quotient-organism-2026-11-25/3b5e9bd2bb3347884a7c16748f9137ab0e8b054b6bf0acaa0fd4d404761a054b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "0eb65379e6a633c000211c950528b03dfc5c7b9b907816dcf44ec8e7b1164e39",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T13:46:18Z",
+ "expires_at": "2026-11-25T13:46:48Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "JL+IBJpqY0IZSP9sJeBM/Xf2cNV6QNAK2Gw27UcIbtx86eo9o6Md8qKKXnOzpl6lA99AiepfwxhaM+40EKtDAg=="
+}

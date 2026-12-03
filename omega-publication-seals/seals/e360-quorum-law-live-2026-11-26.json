@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1189216edadc41ddbf782b668fb18545",
+ "decision_id": "fd_27be9e22c2b147b5b444469a",
+ "seal_number": 380,
+ "seal_label": "OMEGA-000000380",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e360-quorum-law-live-2026-11-26/ec633f001bd0362cbbff0d6025045de3d190da1b7e984ce8c15da6a032909e36",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "83fda7f0361f898a22d8a5d744a29eff2e2af4ce7efd51444c87f48fae015199",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T13:24:40Z",
+ "expires_at": "2026-11-26T13:25:10Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "uqRiH0DJik/KyKly9KGotZo92LQ5XZa77BRCTQnJS3oyEw/XDYTZ1aHo4tnbEFvQxX8yerh6MzTy/o4tuJ/vBA=="
+}

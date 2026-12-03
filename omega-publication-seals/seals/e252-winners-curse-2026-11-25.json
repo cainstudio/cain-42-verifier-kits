@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "617a02acf2ff41a7acd1f3054a62616a",
+ "decision_id": "fd_651ea173474a42699530b836",
+ "seal_number": 204,
+ "seal_label": "OMEGA-000000204",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e252-winners-curse-2026-11-25/383af59fc6e021f4696503c0d2be99ad6474115923beaf22ae86791591909519",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "bf211b7aaa456efe430def8226296307fffee5671b3ca08e993a15697299435b",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T11:41:34Z",
+ "expires_at": "2026-11-25T11:42:04Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "jqvuWhc8QQJbyWItCTHkCTd1MHX/2Bjj70mC7pKH7O6AqPrYDXBlGHiHjfk2WgQamtwWcTH5vSSYE395dEdIBQ=="
+}

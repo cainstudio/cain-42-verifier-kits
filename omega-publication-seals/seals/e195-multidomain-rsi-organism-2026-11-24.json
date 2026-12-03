@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "ea9f358414df47ae8548714af56c7dbf",
+ "decision_id": "fd_1e11a8ec20b94413b45c357c",
+ "seal_number": 145,
+ "seal_label": "OMEGA-000000145",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e195-multidomain-rsi-organism-2026-11-24/8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "0743eb68fcc389b9be520a3823ec068c597b93e4efc05ead8c5bb9e7463b1a73",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-24T17:28:18Z",
+ "expires_at": "2026-11-24T17:28:48Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "AzDI5SctE3W9Ny/L3H+8oW+esoAe1vs75ej9HFsP7CCExLbpNB3mxtjB6X8hb/5tKHGubEU4lUVwVS2Vve+sAA=="
+}

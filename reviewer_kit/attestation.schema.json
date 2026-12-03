@@ -1,0 +1,8 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"cain42.external-review.v1",
+ "type":"object","required":["schema","reviewer","bundle","checks","verdict","reviewed_at","signature"],
+ "properties":{"schema":{"const":"cain42.external-review.v1"},
+ "reviewer":{"type":"object","required":["name","key_fingerprint"]},
+ "bundle":{"type":"object","required":["name","merkle_root"]},
+ "checks":{"type":"object","required":["verifier","tamper"]},
+ "verdict":{"enum":["AGREE","DISAGREE","PARTIAL"]},
+ "reviewed_at":{"type":"string"},"signature":{"type":"string"}}}

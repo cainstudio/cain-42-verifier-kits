@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "c9b3abc14d3b4b749d1102ed90db0e74",
+ "decision_id": "fd_218fa89adb3742d284e2eded",
+ "seal_number": 1484,
+ "seal_label": "OMEGA-000001484",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/leve-evaluation-repair-compounding-2026-12-01/25f66a9598743dd393fd17d88eeb7b2c182dd6bf60a23d87b14c8259b8936f69",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "521ff1525cef75831de203ef7bcb50f0aeacf13537a46ef34dbbd1adfac786f9",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T02:01:53Z",
+ "expires_at": "2026-12-01T02:02:23Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "x6HKWZuA9DplUgJE5o4sDE/WBxmEddjXEHmxHRAs5gA1KWRuvQz5KLmR2XblIU6YJqE0mqfJPI5nppulgTGjCw=="
+}

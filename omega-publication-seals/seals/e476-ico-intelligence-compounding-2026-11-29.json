@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "0792db8bff3e405a8e28baf911fdfa91",
+ "decision_id": "fd_690a02fd2df741a4a618a089",
+ "seal_number": 902,
+ "seal_label": "OMEGA-000000902",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e476-ico-intelligence-compounding-2026-11-29/a8ed6e2d716e4e187d0da44146116c303cf4de4d54010b5a59ba9039b159ffc5",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "ed4d930f041b9469e4340e03284a4589be93841296ba238bbb18d9e62239dcf0",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T11:46:24Z",
+ "expires_at": "2026-11-29T11:46:54Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "ub2cfVI3UJ+iiJuSrYwhvqosIpIm5Rhet7eS8Yni77WL0IWcLyAcP0KPTBfA+6rv2smECVGSB+d6KmjIk0nRBg=="
+}

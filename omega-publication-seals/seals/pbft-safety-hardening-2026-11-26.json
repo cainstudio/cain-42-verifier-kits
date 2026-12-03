@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "48cd02e31ce040579ca13ea95642d19a",
+ "decision_id": "fd_c1091cdbf1384227b9321b09",
+ "seal_number": 363,
+ "seal_label": "OMEGA-000000363",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/pbft-safety-hardening-2026-11-26/864bf4747771d80b10d14fb2084b2515f87d925f01e4a99fe925f5f13f0c5541",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f973951f3ca280a6ccc684b5b1b16afe17c5acc2b3b2123f972579f083649618",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T11:54:56Z",
+ "expires_at": "2026-11-26T11:55:26Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "GAD7FbpG5p/hX/yWi1rl55+TGfzHmkYlMTDZZaUwvz5+LwnwM6HxTJa6nU1gnbN2L8CNcIWit1Ado/1cyXkaCw=="
+}

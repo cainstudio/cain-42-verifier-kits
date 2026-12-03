@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "ab4a25e2a5844d07832bce89bcb6fd63",
+ "decision_id": "fd_a61ce926035e4b56b8d79aa4",
+ "seal_number": 1561,
+ "seal_label": "OMEGA-000001561",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/sml-2-superorganism-loop-efficiency-2026-12-01/badd269abbca39e089473ec1bba6c0df482b54275cdcee54ab202273c06ceb3c",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "48c35759366a7f9bf7a67162676c21d1474fe02c68862a1a03c537df6b202588",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T16:01:47Z",
+ "expires_at": "2026-12-01T16:02:17Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "4kJx25ZvUcetu7pm/W+oZRpAHM2GtHWiJsmjva+yK+Vf1HFix6OpCcw79C0gg5DTpmC01F2cpeel5QGSH7YWDQ=="
+}

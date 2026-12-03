@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "dba2a97e1e0645f89ee424bf499a930b",
+ "decision_id": "fd_fe74243092574ba1b3acaec1",
+ "seal_number": 273,
+ "seal_label": "OMEGA-000000273",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e308-anchor-budget-scheduling-2026-11-25/e8d0b0ad873850ebf31dea4c4d88ec4f05c4ea1cda83f2cbf6531cbd9e4ca10f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "82590025097962926bfe75e184b8a51c9dec2f637e607100e91b550df20d3818",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T19:15:54Z",
+ "expires_at": "2026-11-25T19:16:24Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "q9YkWsf2KHSIt7alLpFr7eFc2UTUihw9zfV5v6nwCcHKVsE092nmUtw6eNppYzlTrLNiV1H/ebZu+6jgXYqfAg=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1a03e399eb184e00923406e34e45bd7d",
+ "decision_id": "fd_4f3062daf84c4abebf104a98",
+ "seal_number": 1077,
+ "seal_label": "OMEGA-000001077",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/sia11r-real-cladder-2026-11-30/aa7b28db988fb6a34aaefe035ecb62bcd30c09323abc8176f31fc275ed167b52",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "74ef2c3bf223226df963e99cce198b6485015efd6dec702e644d5acf57a7d54e",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T18:28:43Z",
+ "expires_at": "2026-11-30T18:29:13Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "tcVCu3KdsGiPrZEE1demph0YeL6XVcJucLG1iPaWsH/TTmSHxN+12l+R7+RaPcV4V1mj5f3hByU9/6aVfMSJCQ=="
+}

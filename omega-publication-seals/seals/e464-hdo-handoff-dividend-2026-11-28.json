@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "61cbfd9663754dad81ebc6a5352394cb",
+ "decision_id": "fd_145c886aa1cc4ffd93638983",
+ "seal_number": 792,
+ "seal_label": "OMEGA-000000792",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e464-hdo-handoff-dividend-2026-11-28/6ce0a83c57c5723a9417ca9898b419148f7a8c9a2f8b0749d9177019b13c992f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "3d9642b40025108d082de032f649e654fc6137207ed0046d0617aff83df0da03",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T16:30:45Z",
+ "expires_at": "2026-11-28T16:31:15Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "OjSY5lbxGn0ENCX9+T95viEcx03vIhJep17bAtHyCrSi1v/0rMi5fCFUjfKcCRG/2lqchT5pylPv4kSvvuWxCA=="
+}

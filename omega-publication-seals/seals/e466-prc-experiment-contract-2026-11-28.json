@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "8defa4d07aba46bcb3634adc990d089e",
+ "decision_id": "fd_d1bcf767d21b40c3a33c168d",
+ "seal_number": 805,
+ "seal_label": "OMEGA-000000805",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e466-prc-experiment-contract-2026-11-28/6ad0cd322db58f1eed882e327909b9969fcb95b95210472841ce31caab42a759",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f13a00b6cdf209493a3faf559043753aa615a347f5c8f7d2cc2a8bb81723b13f",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T19:49:33Z",
+ "expires_at": "2026-11-28T19:50:03Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "+Xls2VLhJAOiuTESgBQRsPxZ5Y91rROHag81Dq3HVH79SlDFl/PwjdkunbQ3VJ3Cz+xeKQKobGmD/jHBhLNyBg=="
+}

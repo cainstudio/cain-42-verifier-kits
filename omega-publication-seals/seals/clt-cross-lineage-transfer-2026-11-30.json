@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "b5c39b6e9c27481d9cdbb56d535b43cd",
+ "decision_id": "fd_a357d296cadf4bc7a4e7e556",
+ "seal_number": 1342,
+ "seal_label": "OMEGA-000001342",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/clt-cross-lineage-transfer-2026-11-30/bf01e5906d48dd292336cf4bf32ad40949dfc64fe36760590150bf13bb12beba",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f461fbc6aad8e65026dbc618bc2d7df13c4675c38d84e0e279b9bdf35fc52a37",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T01:19:32Z",
+ "expires_at": "2026-12-01T01:20:02Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "sSRGvTeAKtbjGki6W36FJ4fz40hmCbIkM5qPbXT+VT8QMhewJynK8jQ6L9abU+7Yda5G/GQHoWA4RHzcs+8yAQ=="
+}

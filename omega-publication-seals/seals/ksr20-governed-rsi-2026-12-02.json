@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "74e5da89572046f295cb27cb6d5629cd",
+ "decision_id": "fd_f27b805f17ef436abeef6e11",
+ "seal_number": 1636,
+ "seal_label": "OMEGA-000001636",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr20-governed-rsi-2026-12-02/73ac9f3c231b39de1fbb5dcd55b72a4968c963ec422e2b475211dac339158a66",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "295134769363cd7a6bf89fb3c3f9ca09a11aa640890e3bcbbc165407092bf16b",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-02T11:14:05Z",
+ "expires_at": "2026-12-02T11:14:35Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "WOdfeJvTJgXsDxBvngT8jlVFy0gh1uhdeuWTzu4bha0mya7xUwiQ+yhd9/9UohUotJg6MVfGiJdIHBAlL89jDg=="
+}

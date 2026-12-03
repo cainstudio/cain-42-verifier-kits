@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "5daee312621c4df883718d46babd59c2",
+ "decision_id": "fd_d01125c4f198457292afb2e3",
+ "seal_number": 421,
+ "seal_label": "OMEGA-000000421",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e376a-source-diversity-powered-2026-11-26/3468ca3d08b5a6623c7bc60b92d7ba365469952b1d023e1e3bab6fab2d3e6122",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "4c0b47263106264176193e599928f3f1efd9d8e1704879a1eb273f493bf1c06d",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T17:05:42Z",
+ "expires_at": "2026-11-26T17:06:12Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "xguDgFZ4gY+clp5w6F8zLrlwNxC4YZfr3HoeQqQHKYbv4FJBKDJpkzoNT84bCsdYwwratihfu8Q5DjWYJeA7Dg=="
+}

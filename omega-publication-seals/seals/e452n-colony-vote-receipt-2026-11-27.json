@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "a3417d6a670942c69e074079adc6a382",
+ "decision_id": "fd_90dbd7bc1d0a417dba0f2144",
+ "seal_number": 687,
+ "seal_label": "OMEGA-000000687",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e452n-colony-vote-receipt-2026-11-27/2864254d23822490d4c9166a4c909f37fa8b09ec4d6e4a71b1774a4be224e87a",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "50023ddbdf3a847f490a7ce216614ca65116b221672c2fefb3cb9b0af5b120d9",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T22:31:40Z",
+ "expires_at": "2026-11-27T22:32:10Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Jp5pp45ggoFfAsQWZeDLfdY0XZS2fzhtO6PBiNhYByC3gEyS29f6FLpE98MGocqt6B02laePZq57htBVumngDQ=="
+}

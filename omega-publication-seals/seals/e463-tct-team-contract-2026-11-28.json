@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "746200b982f342ce955448e2bad99c2b",
+ "decision_id": "fd_fe4290237c294246b51c2bec",
+ "seal_number": 786,
+ "seal_label": "OMEGA-000000786",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e463-tct-team-contract-2026-11-28/aef94bb5bfffc11be3e6985644726507bf0220f336b96378c85f2a2a1be81908",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "08821bb3b2535ded1ffceddb4af6f889f45d232df8bbfdae1ec9796599e7e626",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T15:19:55Z",
+ "expires_at": "2026-11-28T15:20:25Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "1fWXTy9vkujnCtP5WwykWo4ofGb2UeTuF266T047mjXkiIC/J3graQSFEyU1EW9YvWdv1vuc4t/ibMXvEQkmDA=="
+}

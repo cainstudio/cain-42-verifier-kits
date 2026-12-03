@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "27776df165dc456c82ce0e5eb0c85930",
+ "decision_id": "fd_1fbcfe4320f6445c876963ee",
+ "seal_number": 1566,
+ "seal_label": "OMEGA-000001566",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/rwt-1-real-world-transfer-2026-12-01/48198153b9cf4005514f98e2ceea2c19047fc397e95e076c527f1f1595c79855",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "bb023fe9ad0b5fe1206af132dc0b0c70b22b1e83440827285138468cab8a7f4d",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T16:07:29Z",
+ "expires_at": "2026-12-01T16:07:59Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "cixKVMsuPpx4G3nxuca2ee4TDUzvbt4auuf2iLApFmreglMpSzmSIj8vls9eIBDFu+ZSRsUZAsQxDyT+xUHeCw=="
+}

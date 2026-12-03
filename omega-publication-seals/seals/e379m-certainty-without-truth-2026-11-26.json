@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "42a6a8b4950c4e9b836620514bf0707d",
+ "decision_id": "fd_ad9d48f140064fb193276698",
+ "seal_number": 428,
+ "seal_label": "OMEGA-000000428",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e379m-certainty-without-truth-2026-11-26/8fafafa82037b1b8cd7ddf5d17a1d4a133d7d1e2b892a2c2a4b334639709ba67",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "a8b8b931584650433d100eb579d79ddb1bf43bb09b4d263056cf354882a37379",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T17:31:36Z",
+ "expires_at": "2026-11-26T17:32:06Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "IaMSJEEqwrrhjo0sWO3M3EAL4CQ3fnf4/4MrvhRWz3JuJlhU4lKuTFKghOvZRRmLVs+Ja2Y7U0G6YrrMJRuSAg=="
+}

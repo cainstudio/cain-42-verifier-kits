@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "6d8b1bc191af4fd1b13d49b90107e128",
+ "decision_id": "fd_50b904eb30244489820701a0",
+ "seal_number": 144,
+ "seal_label": "OMEGA-000000144",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e187-strengthened-learner-2026-11-24/772ab7df5903bf3c5e5459fc1bec795343e63a4aea91bf10657f19013c0054f0",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "844a0293d61b7bf7eb349df88b4f59b3b38439594cdd0c04552c6c517f5cc891",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-24T17:27:56Z",
+ "expires_at": "2026-11-24T17:28:26Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "cFBuNB7WqVYYQ7COv1/kwHl0rWBsOsXWkEfA7iTrzxoItwJe0ehFHW9dyfd+YYwUup8Rxh7WT//fntXN44pkDw=="
+}

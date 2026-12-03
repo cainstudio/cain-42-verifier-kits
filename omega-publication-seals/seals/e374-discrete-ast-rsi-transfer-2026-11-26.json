@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "4c2752c67b61408b8397bacb06487f21",
+ "decision_id": "fd_d53237f9f2234a0bad0086a4",
+ "seal_number": 417,
+ "seal_label": "OMEGA-000000417",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e374-discrete-ast-rsi-transfer-2026-11-26/c8a7cec3d053ae3c549f1ecb68f2e3ededad9b34d6f920ad5c1741ba76ea9a22",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "39e508c696bdb1cda9bccbd4d5f9dfe52db735895edcf85757aa485cdb4adba6",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T16:54:21Z",
+ "expires_at": "2026-11-26T16:54:51Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "EwAB6Znfg9YffRgmgv3EJrPwJvIVmmC8tpbDk4B8YFnyDnsqW5YU0pnRN+aaHvuyHumjZq9zmsGZ4xnX5tk3AA=="
+}

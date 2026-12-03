@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "5245f1262a46488d9d7794f8fc79aa58",
+ "decision_id": "fd_edfa511e05fc496193581f77",
+ "seal_number": 1658,
+ "seal_label": "OMEGA-000001658",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr25m-memory-retention-rsi-2026-12-02/b825421d4a233a24acee45643b80d479257e0d8626e6b630c3da368392e769cf",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "9bcbb76ea37b795f37965780c1bcb25536d651947e0acc18cb7c35eca606133e",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-02T22:31:04Z",
+ "expires_at": "2026-12-02T22:31:34Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "JonvKeYZF5haso+N9ump6JUBZQazlcw6+wa22Jn158A6vFFpzPLRGNz57j6oYWDCaxrD1fafxdCKl8K6EWnrCA=="
+}

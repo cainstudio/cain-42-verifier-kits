@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "7e5188e09e794f2c94f46ed4922c55a6",
+ "decision_id": "fd_ee4e9cd5e0ca4c96af8ce3f5",
+ "seal_number": 1253,
+ "seal_label": "OMEGA-000001253",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/pps-poisoned-pilot-2026-11-30/eea7a619c4d29746bdfe5769da71278f14ee1efe070a23fe87e2d79b69176c35",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "37c8f83d6759498845285de948b656be06aaa14f1b7e75f728f471c203fb18b5",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T19:45:12Z",
+ "expires_at": "2026-11-30T19:45:42Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Rt/+fsAwkw5Io3d/cVTQfvh4Cf1wOwrMDP+vf7VdhhjTE6mVPuYG62TT5kHmNlevKohmH3T/lLVuqeJ0qhNICA=="
+}

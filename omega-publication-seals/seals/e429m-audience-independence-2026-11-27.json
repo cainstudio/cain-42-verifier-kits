@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "32e70503b6554cc8920520617469b85c",
+ "decision_id": "fd_ad5aaee5973346aea6f9e6dc",
+ "seal_number": 600,
+ "seal_label": "OMEGA-000000600",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e429m-audience-independence-2026-11-27/b45e5d53153625da8bd962bd1d267e0f8e3d05980b68d7362477ee8648e8834f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "9ae0edecb6e10fa778dba648469363dcedd685b44e43d4bd023154342bbe0ccf",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T17:17:38Z",
+ "expires_at": "2026-11-27T17:18:08Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "/G/OCvrY8dw6se4F7pDhpT9u4DxHaqFBOjlnmV9j/Eb5AGTioS8aHc528AxbhmvyOgq4muP9a0cvtvlEEwPoCA=="
+}

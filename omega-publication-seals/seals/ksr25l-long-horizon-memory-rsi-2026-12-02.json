@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "b54538d0ad3a424cba7c0f5c8fca656e",
+ "decision_id": "fd_91a64135dcab4800b0a57151",
+ "seal_number": 1657,
+ "seal_label": "OMEGA-000001657",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr25l-long-horizon-memory-rsi-2026-12-02/76790d6cec7bc528daafc6fbf97304cfd5c538cb88045a7dba0246bf651b9fba",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "9de8a04b405cc1197159b2e11f1a3613b62b9a55811d5fcc6c5af9743e028b05",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-02T22:04:30Z",
+ "expires_at": "2026-12-02T22:05:00Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "DQZcvXxrx7enLEbGRzTOFLsH5Jvi8stzRhAa0NR8KKhFv8fp4VFSme//HuvfCiZ0YVQ2HiLy/phw990ZZEUqAA=="
+}

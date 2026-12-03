@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "f01a7ea6355b4183a0dc815f5fd674a6",
+ "decision_id": "fd_06660c0ebafe4b95917eb3d5",
+ "seal_number": 823,
+ "seal_label": "OMEGA-000000823",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/man-trial-manifest-2026-11-29/cd004503a3d1306106e140bee07d6b764b5c209af23187ccd84849f38732ce92",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "9d446680df504793ad64b54380fb15315f3fadade7fddee553f06fe6cbaaf852",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T21:21:25Z",
+ "expires_at": "2026-11-28T21:21:55Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "sh4EVd0/vIsgZ/btxQwVWL3c2XAXhrpaGrt+cdblgIBM8jc1jBzFnwXAYIHjL8lKmllYeLn7aXWBOLGOpo0ICw=="
+}

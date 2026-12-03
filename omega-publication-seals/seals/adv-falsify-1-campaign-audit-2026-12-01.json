@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "b86efef9c3874694a2ee89db3d97439d",
+ "decision_id": "fd_fd7aaae5b5ec4a5c9569e71b",
+ "seal_number": 1569,
+ "seal_label": "OMEGA-000001569",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/adv-falsify-1-campaign-audit-2026-12-01/6d9e4b3420c322d7b79b093595ea4790e7e0670704c089c3b61eadd6fecf01be",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "cfd5a85e6a71b786d275192c988abf562a23c327b1391299a19d7ead61e851c3",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T16:11:29Z",
+ "expires_at": "2026-12-01T16:11:59Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "4vFbyhIpyQv+0ZtTYfZkPOugL1M6J4lAW92nEeq6L3hVqPMdD0D0u/LA3dIjg9DFaKvAatf8id+JXN8qPaeDAQ=="
+}

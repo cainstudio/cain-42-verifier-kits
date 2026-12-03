@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "916445fd3bd8423c9751829412c0c9d6",
+ "decision_id": "fd_71f0759e46124165a3fcd25a",
+ "seal_number": 912,
+ "seal_label": "OMEGA-000000912",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e478-srs-shift-robust-selection-2026-11-29/df109dabe504381b87ae1c4bff7dad9346577f1fba91c942ceb2d946e9cded03",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "8098239bd74436e52d1fc9f8b93bc43f65599ed40eacf66c28b73d8cd80dab54",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T12:24:30Z",
+ "expires_at": "2026-11-29T12:25:00Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "0EDU1H4BSgIIZEZxS3mHWxiI15ZAghm0YiHNE/tGYA6iifg86sjBdCZ6LRj4NSCSU599/nIZLif7MZZ+SPyrBA=="
+}

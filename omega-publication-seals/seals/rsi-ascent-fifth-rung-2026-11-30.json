@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "2c54e64116a54cfe9c71ec0ee8595562",
+ "decision_id": "fd_8de2087a03b64a519b2b6223",
+ "seal_number": 1313,
+ "seal_label": "OMEGA-000001313",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/rsi-ascent-fifth-rung-2026-11-30/f255bc2fd34477721697e583419d2ab2a93fe282c4babadaf6c08207a56aec25",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "bdf34636a6c6bde442b8b41f8d1347cac56d75932b1043676f4d8ab870e400ac",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-30T23:19:13Z",
+ "expires_at": "2026-11-30T23:19:43Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "ynjL5XCaux2zAMr0ivPZMzOPpGP7hlgd2MDArTZUnGLpcKnCNvLT9tEPxdJt6xv7FYut62CvA+3GtmK9XKdaAg=="
+}

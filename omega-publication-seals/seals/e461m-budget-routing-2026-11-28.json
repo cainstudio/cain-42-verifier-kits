@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "ab4ce6faecd3456085c399b5a51ec5cb",
+ "decision_id": "fd_c30db47318ff4e76b891afbd",
+ "seal_number": 777,
+ "seal_label": "OMEGA-000000777",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e461m-budget-routing-2026-11-28/c2fbf8b747ae45fce18e86d01115209651679254e339364a7c377f862ed88c8e",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "79f2c948b5aeb30fcacc7c18d90cd7a5bafb11da05daa1c330b6571e02e751e7",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T14:38:38Z",
+ "expires_at": "2026-11-28T14:39:08Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "BthEYud4GRkiBQdO9zyXur91TfMZ8rl5zF8N8P/4uo+Sa6mYLwJXLy1aAkCFKbmlG2GLmnAd6o3x4Hr0Wb68Ag=="
+}

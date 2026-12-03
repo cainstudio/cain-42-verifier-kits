@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1672d9221c4e4739b0f39d1b25b86207",
+ "decision_id": "fd_b35de7951e1f49c7a8b04e1c",
+ "seal_number": 897,
+ "seal_label": "OMEGA-000000897",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/oec-open-ended-composition-2026-11-29/2b978a323d5409f1fa3d3d4625a461ef9018ee0914bffb17b7731bbb19cd5d63",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "8f6f9f176ed295041dcb0697b22752d586b49209665b5edc71abd0880b1eb114",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T11:06:36Z",
+ "expires_at": "2026-11-29T11:07:06Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "/akcej+8T7uxvXpsyD6s38Ztabk5h5OPSWL4O43ujkDZ/2aaiYAKHmb4GpGys8elsjHWwflyJfcOkjQQaOQeDg=="
+}

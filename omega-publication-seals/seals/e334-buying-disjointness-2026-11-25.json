@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "821460099d1c49b9a88b1bd924de4d7c",
+ "decision_id": "fd_b37b8592f1de4c62bbfccbe6",
+ "seal_number": 308,
+ "seal_label": "OMEGA-000000308",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e334-buying-disjointness-2026-11-25/e2b6f678f65595b8963639bb45a969486dd84947648f9c858fe4f2dfc015a820",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "767ac4f25ff6fe2b0b924fa454cb4516f25e12fc18597c895e0b7a0e5e3dc514",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T23:56:45Z",
+ "expires_at": "2026-11-25T23:57:15Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "A/eQiugr+hjj8EGRjyHhA2mv6LydJCePKPyZ0UYPQu5D01r10ep6L/u/wriUy2B2qoRYMMFEZM7lkX6EXg0sCA=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "35bfe5438fa74de18069085fc80c95fe",
+ "decision_id": "fd_0b236fd16140430c8fc966a1",
+ "seal_number": 340,
+ "seal_label": "OMEGA-000000340",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e348-robustness-ceiling-2026-11-26/00a71f061383fa6486d5968372db85c1f57042e2ad976ba528744f76a8965a2b",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "121ff7721ab84edff6756e535982b403a841d65bfd94972f2ced90c912a580ad",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T04:26:42Z",
+ "expires_at": "2026-11-26T04:27:12Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "12i7X/i6HBMzp6NvU9tXb8ChUcePkmTRf4CYDKkKpHjFnzcK7xHxXo9w0TlgcyC8YP6y08hEumQYX4jtA2vaCQ=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "70c6ac6186f24fcdb51c2256e6b9bf0e",
+ "decision_id": "fd_98b9ad0d57b648a6a0560a2b",
+ "seal_number": 473,
+ "seal_label": "OMEGA-000000473",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e401m-grant-attenuation-2026-11-26/598d02f67cde0c362ae3f0623a4b58de9350e3ad8d606990dffd419cc3b3c21c",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "4176a3bc1dffe755e8ad0ee6e64a0549bcd38fb943298ddf83b4e5bcc97af522",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T20:23:11Z",
+ "expires_at": "2026-11-26T20:23:41Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Ve3hhFNxk8E212RF3NdYpMW/+ttySARFLNQG34BJEdpRtjbLUipaoSLqgtbXls2MAttPMcmiJmn5wXbOJez5DA=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "751dfca9b360426897016e7b7f6ce6db",
+ "decision_id": "fd_6dd424540c504fe38e527fbe",
+ "seal_number": 729,
+ "seal_label": "OMEGA-000000729",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e457c-skill-card-2026-11-28/a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "6e30c9b5458b5dc528e3e80b7fdb9428a41ea859e59115c91b0052c22dc5ea22",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T13:05:29Z",
+ "expires_at": "2026-11-28T13:05:59Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "FXlDMhyirVzKQAXCOJ9c4NhgpwQPs6qJXNPaNAEBi8dmLWSsH4wHC9PXxvAEcg5dUvHSQJorlaQC5NhjeUbtCw=="
+}

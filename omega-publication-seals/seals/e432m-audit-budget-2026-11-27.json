@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "d4b899e6bf334889933e3d4d7069dc6c",
+ "decision_id": "fd_b80771fe81654ff1ad922187",
+ "seal_number": 608,
+ "seal_label": "OMEGA-000000608",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e432m-audit-budget-2026-11-27/97d0309afaf312b2e3a9ba552ddd9bf2b62b9c7a6589a19cba8c711ca1fd10b0",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "d617854bd37a236f7a5061598c7afd9ccad499b0b9ed113c383ae9cd7a41a6a1",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T18:14:49Z",
+ "expires_at": "2026-11-27T18:15:19Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "Mjw7DU3/DIeGBtRjYFTSxj7Go77lxhUxwVYclRCcwsF4PfutY7XKV16rF7NT0lZqgBml4KzxON0f+ByCGxuCDA=="
+}

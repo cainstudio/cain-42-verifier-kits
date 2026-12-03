@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "afb9b9245c6e42e4a789d16107af4432",
+ "decision_id": "fd_10092c14d875425cb9b30233",
+ "seal_number": 373,
+ "seal_label": "OMEGA-000000373",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e357-superorganism-docket-2026-11-26/7ade9e387cc35ef934e5bc7daea68278a0f55bebf21bc999eadf029e37515fa2",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "0afc6d5377f4795f2fc2c27702d6e781ce992fb2f7ce757cf6ae7b2ca8bd2f91",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T13:02:44Z",
+ "expires_at": "2026-11-26T13:03:14Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "WlR87mKXp5LD0+nvgKqkSu55WW0ThW/GZI9AMjsd3CMkoNuQU6gR71xMF9C9RBs1VQ5FF/3PNP3Pptx0h40kAg=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "41ad107cf9994317878c2b63bb490293",
+ "decision_id": "fd_540cd8244bb544a7bed5d78e",
+ "seal_number": 813,
+ "seal_label": "OMEGA-000000813",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/cba-confirmation-allocation-2026-11-28/2f0a8566097d5a4dab73811b504523728347ce76334d2cce564f350cff66bc08",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "924d9bf82b3700a1f1e35f4eb5a4031b9b23dc9c5ef0169062eb6588b525c6fb",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T20:28:04Z",
+ "expires_at": "2026-11-28T20:28:34Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "ihUo2+Ly9NcvzxkL6UZjSJ+u0vO3GQfcU8mRqagAcpNEYcJfiOiH3rnKLi3gIIJIf/WZtCF/gOk0L14hOUelBg=="
+}

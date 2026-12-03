@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "da6e771ea2014ef8b505b231e3bf5562",
+ "decision_id": "fd_8a034f266afc43fc9ddd2c70",
+ "seal_number": 795,
+ "seal_label": "OMEGA-000000795",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e464-tcl-team-contract-lease-2026-11-28/a3fe72fa551749682f56c5ecc1084e35d6ae07d17a9bc55622c7ee8e59b789d8",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "34cd66ba62c71ee71a78e09284c5197b570f31603062fb4f456b052fa86f3d8d",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T16:34:32Z",
+ "expires_at": "2026-11-28T16:35:02Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "zlSbNIdf1jjhvfqlTYNMGhDHUZEfGUv1MqvFYRyeXjLE0CNvJe1HUkjlFUVKU55IJfavjrKeyc5hPdwgmjdXBg=="
+}

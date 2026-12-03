@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "61fbe139c4d94966a68311c2293fb105",
+ "decision_id": "fd_6724b4d195144dde90229157",
+ "seal_number": 238,
+ "seal_label": "OMEGA-000000238",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e284-cross-panel-audit-2026-11-25/7a09e3c74d96ef8747b9567cb58f2d629c42808ff09eccefb676993008f3021f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "59570b12337efca591823bf57e130683c7e197cc8f95f0f8515f1a3a87c7909f",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T14:46:19Z",
+ "expires_at": "2026-11-25T14:46:49Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "WhntvmDiMfLLFo6dRKkI2o6QGWmwO1lJ34Vz5B+SiqOVN2U4Stl/1PqtBhPbn2Wvkm+glLHVhniMifXACn/6Bg=="
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "f2606df9fcb44ee4aad28407a08bd19d",
+ "decision_id": "fd_3330d81a218d4dd9adcf1d20",
+ "seal_number": 175,
+ "seal_label": "OMEGA-000000175",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e236-knowledge-retention-transfer-2026-11-25/fb313b1a887a352fc2efa07b3323a643213eeeab854936dc522cf65cee690e2f",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "6425be996999cd99cefe471b0ad20d66755c36d8c4149b31a3d64fce5cc0f0a2",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-25T01:15:31Z",
+ "expires_at": "2026-11-25T01:16:01Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "lFB3PDUKqaDt7q35W7kUxL4IYX9bzVBFfMncvHY749q50EkxUv6vW6JAjiNr5xktCRaafdPgyesjkiyI40PODA=="
+}

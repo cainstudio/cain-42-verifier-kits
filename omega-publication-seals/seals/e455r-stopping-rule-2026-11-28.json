@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "dc8cde50e18240839ca5b29b2fb88483",
+ "decision_id": "fd_4985b868ff734d97b7263791",
+ "seal_number": 724,
+ "seal_label": "OMEGA-000000724",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e455r-stopping-rule-2026-11-28/792c7eca820e175ec3163ca2ccee9eed47176bf24419f69687c122d3d12a16e5",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "ef8e2471dcbefc7a14a4373a35e0398ff5dbf947c54c56f6100c77c7de1d0fd1",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-28T12:44:13Z",
+ "expires_at": "2026-11-28T12:44:43Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "JVlwI6n3+Q5Rfh0+bF63FFIT/p48hPrwgLxOGHhfjvAWH73R6fErOnveb13gLy2NpERdQGaatqvINtb/n0qoDw=="
+}

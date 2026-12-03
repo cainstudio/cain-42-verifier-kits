@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "34422457533d42e4b0fb08a7b0c6c0c6",
+ "decision_id": "fd_263df521ca314459bec217c8",
+ "seal_number": 605,
+ "seal_label": "OMEGA-000000605",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e431m-auditor-diversity-2026-11-27/f59fe29c3b8b656ee624bb7edb5f66c3b0663371e8e4b27fb7157a86fe6d4cb6",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "f235ee03ca997a003e31cb4144d6fcff4f9e4e9ddf02a2feaee5d046215325fa",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T18:09:31Z",
+ "expires_at": "2026-11-27T18:10:01Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "ZjZwClscS4/0TeOJXWeAbAGUegx6W233uty6eGxt3TLCIExqDR4LW0B12vcS3o28VEUGyFMVJVB/zD66VnTYDA=="
+}

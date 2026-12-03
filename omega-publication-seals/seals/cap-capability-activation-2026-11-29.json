@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "f7cd38effc01480aa9588695d422567b",
+ "decision_id": "fd_26b9affa746a4cfc9630d6d2",
+ "seal_number": 879,
+ "seal_label": "OMEGA-000000879",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/cap-capability-activation-2026-11-29/e6a0ec08be215743e54d8328700cb75f099322ef92166668dd94a27e17339c07",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "363de662804489edc3d1b1dc9b3f685f0195c39317735fd66140b4b3531efe7b",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-29T02:43:39Z",
+ "expires_at": "2026-11-29T02:44:09Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "TLMHAWANXfEoZ/cpfcbJQSKaHrSr0UhiDUMcPRzwQ+6q2LOHzVj/iZaiFc0aD6Cbk9+vQj/tF7o1h5V++viNBw=="
+}

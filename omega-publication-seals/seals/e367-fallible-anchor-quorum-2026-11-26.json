@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "8ee0f90e228a4fbe898a7050211f1c35",
+ "decision_id": "fd_97df753ef01a431bb391db4d",
+ "seal_number": 392,
+ "seal_label": "OMEGA-000000392",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e367-fallible-anchor-quorum-2026-11-26/356fdc88dfec3bc6710384fef7519eab9dc4e561b3ea8e7ce7ef649f8bc29dcb",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "edc9fa595229f6b500e4f049ad42bd27a058ea691c359de0307e855bc7d44c70",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-26T14:29:46Z",
+ "expires_at": "2026-11-26T14:30:16Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "cX6GZiIuQ1wENXIhv98mfiFoFNWk4lF6c5pyw0VD0EyqBlyppqxh3Cbj8uZ6ZCSg1SRoPSyRzEZKBbwygfSZAA=="
+}

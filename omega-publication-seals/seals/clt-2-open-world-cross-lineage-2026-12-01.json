@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "60ea51fc34c84668a79daa1171d81c5a",
+ "decision_id": "fd_8c0e409b4b3b4d43ad220334",
+ "seal_number": 1559,
+ "seal_label": "OMEGA-000001559",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/clt-2-open-world-cross-lineage-2026-12-01/daeb7fe447d22f5531ccdd8259da4748048dfdb894e8d0055d2790468cdf35d9",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "75aa7188ee028a03c119e1b0d559373f2256b5ff86e0020513fd0034d8632740",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-01T16:00:18Z",
+ "expires_at": "2026-12-01T16:00:48Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "3u8VjSX4Jp2r2vcq7PlWVGV7h7FI6GFIlOjR2VdfTMMgnKWaELy18NBgCa2ekxXbZtC7e36axkurjrGEWwc3BQ=="
+}

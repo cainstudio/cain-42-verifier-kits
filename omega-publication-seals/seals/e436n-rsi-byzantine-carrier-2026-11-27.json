@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "b144a17d994b466eac4f37708e7ebb40",
+ "decision_id": "fd_605dd2521b3340ff8da44a91",
+ "seal_number": 613,
+ "seal_label": "OMEGA-000000613",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/e436n-rsi-byzantine-carrier-2026-11-27/69e184dd8adaa95e2629635805a3494ff5c055af6a2ce5cbdb08f5e5a248e298",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "18c9995a65bb2f937781654767a48d2e769673668f734f74a6c2a4b09d1e8b78",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-27T18:47:35Z",
+ "expires_at": "2026-11-27T18:48:05Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "BaMNOHrKKNyw3uWuc3cqYU9VAMK2EQTD1jLJLDNhPpeDajk++0iylCTYjK9ZBi43RFcQ36sjRq1RSQKrt7/KDQ=="
+}
