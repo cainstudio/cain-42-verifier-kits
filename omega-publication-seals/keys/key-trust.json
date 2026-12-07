@@ -1,0 +1,135 @@
+{
+ "schema": "cain42.key_trust.v1",
+ "issuer": "FIRME AI CORPORATION (CAIN-42)",
+ "generated_at": "2026-12-07T09:20:00Z",
+ "bootstrap_assumption": "The verifier trusts the public keys in this file because a human pinned them out of band. Fetching the same keys from cainstudio.online only proves the issuer still serves them; it does not create independent trust. No third party has attested these keys.",
+ "pin_procedure": "See AUDIT_REPRODUCTION.md. Compare fingerprint_sha256 with the value published at the two issuer URLs and with an out-of-band copy.",
+ "keys": {
+  "8fcdf85b4a675f0e": {
+   "key_id": "8fcdf85b4a675f0e",
+   "fingerprint_sha256": "8fcdf85b4a675f0ebe3915613ec958ea6e02369c2ad26cb70c9fe42fed87569c",
+   "algorithm": "Ed25519",
+   "public_key_b64": "FkHArqH0TyLOOqTFtDaJqUUWj8XhXF4EGmxkaaqoWFA=",
+   "role": "omega_seal_decision",
+   "status": "active",
+   "valid_from": "2026-11-23T00:00:00Z",
+   "valid_until": null,
+   "source": "https://cainstudio.online/fabric/omega-seal",
+   "observed_at": "2026-12-07T09:20:00Z",
+   "revoked_at": null,
+   "rotation": {
+    "policy": "historical seals remain verifiable after rotation; successor key_id is published before the old key is retired",
+    "successor": null
+   }
+  },
+  "2232b4add9b35d40": {
+   "key_id": "2232b4add9b35d40",
+   "fingerprint_sha256": "2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d",
+   "algorithm": "Ed25519",
+   "public_key_b64": "b6hfA2rpAdV29FOdhNXGkk4t91mCV0AnfFYwq0HO0R8=",
+   "role": "execution_record_signing",
+   "status": "active",
+   "valid_from": null,
+   "valid_until": null,
+   "source": "https://cainstudio.online/keystone/public-key",
+   "observed_at": "2026-12-07T09:20:00Z",
+   "revoked_at": null,
+   "rotation": {
+    "policy": "record_hash signing key; not used for OMEGA publication seals",
+    "successor": null
+   },
+   "signs": "SHA-256 of canonical JSON record (sorted keys, no whitespace)"
+  },
+  "b3c8b81904c6c5fc": {
+   "key_id": "b3c8b81904c6c5fc",
+   "fingerprint_sha256": "b3c8b81904c6c5fc488291817cc66d9186a356695ff2eaa551475f41073355a5",
+   "algorithm": "Ed25519",
+   "public_key_b64": "vxjpwp7HlNHusE21m1bcLDy8CwNbErxp9FtJCrctbdE=",
+   "role": "pbft_cluster_node",
+   "node_id": "cain-mr-node-1",
+   "region": "atl",
+   "cluster_id": "cain-mr-03",
+   "status": "active",
+   "valid_from": null,
+   "valid_until": null,
+   "source": "https://cainstudio.online/.well-known/cain-keys.json",
+   "observed_at": "2026-12-07T09:20:00Z",
+   "revoked_at": null,
+   "rotation": {
+    "policy": "membership-pinned; verify against the published cluster commit",
+    "successor": null
+   }
+  },
+  "02ca2ff2a17c8705": {
+   "key_id": "02ca2ff2a17c8705",
+   "fingerprint_sha256": "02ca2ff2a17c87058a09fa2e026bd9bcd95fa2924fc34c5d02e3356685ab227b",
+   "algorithm": "Ed25519",
+   "public_key_b64": "riT7vpUegPEUR8orAqgcpEpdY8YI2mGYXHdkIpju3KE=",
+   "role": "pbft_cluster_node",
+   "node_id": "cain-mr-node-2",
+   "region": "lax",
+   "cluster_id": "cain-mr-03",
+   "status": "active",
+   "valid_from": null,
+   "valid_until": null,
+   "source": "https://cainstudio.online/.well-known/cain-keys.json",
+   "observed_at": "2026-12-07T09:20:00Z",
+   "revoked_at": null,
+   "rotation": {
+    "policy": "membership-pinned; verify against the published cluster commit",
+    "successor": null
+   }
+  },
+  "d4720082467de905": {
+   "key_id": "d4720082467de905",
+   "fingerprint_sha256": "d4720082467de90502def7d0b755c195e74936682a9b9d0be22b9c45d24a325b",
+   "algorithm": "Ed25519",
+   "public_key_b64": "05ABjKsgxxCqhgfZJ9DtjnDENO8kSd82WqLfrRUq6Qw=",
+   "role": "pbft_cluster_node",
+   "node_id": "cain-mr-node-3",
+   "region": "lax",
+   "cluster_id": "cain-mr-03",
+   "status": "active",
+   "valid_from": null,
+   "valid_until": null,
+   "source": "https://cainstudio.online/.well-known/cain-keys.json",
+   "observed_at": "2026-12-07T09:20:00Z",
+   "revoked_at": null,
+   "rotation": {
+    "policy": "membership-pinned; verify against the published cluster commit",
+    "successor": null
+   }
+  },
+  "e937e3eedb99ffec": {
+   "key_id": "e937e3eedb99ffec",
+   "fingerprint_sha256": "e937e3eedb99ffec5ce85f81a6694abba09338f2d208dc9b013a25ee0e45fc81",
+   "algorithm": "Ed25519",
+   "public_key_b64": "QO/JXphJ858ZBu0wpCXTHcskThjkid68PfsfBjHhaZ0=",
+   "role": "pbft_cluster_node",
+   "node_id": "cain-mr-node-4",
+   "region": "mia",
+   "cluster_id": "cain-mr-03",
+   "status": "active",
+   "valid_from": null,
+   "valid_until": null,
+   "source": "https://cainstudio.online/.well-known/cain-keys.json",
+   "observed_at": "2026-12-07T09:20:00Z",
+   "revoked_at": null,
+   "rotation": {
+    "policy": "membership-pinned; verify against the published cluster commit",
+    "successor": null
+   }
+  }
+ },
+ "revoked": [],
+ "key_roles": {
+  "omega_seal_decision": "Signs OMEGA seal records (cain42.omega_seal.v1).",
+  "execution_record_signing": "Signs execution record hashes at /keystone/public-key.",
+  "pbft_cluster_node": "Ed25519 replicas of the PBFT evidence cluster; membership-pinned."
+ },
+ "notes": [
+  "The OMEGA decision key and the keystone record key are different roles and MUST NOT be treated as interchangeable.",
+  "Cluster cain-mr-02 is quarantined per the public status note; its keys are intentionally not listed as active here.",
+  "Revocation is expressed by adding a key_id to 'revoked' and setting status to 'revoked'; historical signatures remain verifiable but are reported as REVOKED."
+ ]
+}

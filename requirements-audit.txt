@@ -1,0 +1,4 @@
+# Pinned dependencies for the standalone verifier and reviewer kit.
+cryptography==51.0.1
+numpy==2.5.5
+sympy==1.14.0
