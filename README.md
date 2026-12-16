@@ -7,4 +7,7 @@
 - `omega-publication-seals/`: the OMEGA seal index (700+ seals), per-seal signed files, pinned keys and `verify_omega_seal.py`.
 - `reviewer_kit/`, `reviewer_kit_rsi/`: clean-copy reproduction kits that copy each bundle, run its own verifier under `python3 -I` and check the seal and Merkle root. They also ship the `cain42.external-review.v1` attestation template.
 
-External reviewers are welcome; a FAIL is published as readily as a PASS. See https://cainstudio.online/review-rsi.html. **External attestations to date: 0.**
+External reviewers are welcome; a FAIL is published as readily as a PASS. See https://cainstudio.online/review-rsi.html. **External verification of this repository: open.**
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
